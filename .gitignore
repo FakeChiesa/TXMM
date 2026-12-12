@@ -25,3 +25,5 @@ kaggle.json
 *.db
 .DS_Store
 Thumbs.db
+
+TxMM_Summary.pdf

@@ -1,0 +1,27 @@
+# Jupyter / Colab artifacts
+.ipynb_checkpoints/
+*.pynb_checkpoints
+
+# Python cache & build files
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Environment & credentials
+.env
+.env.*
+kaggle.json
+*.pem
+*.key
+
+# Local data dumps & OS files
+*.csv
+*.tsv
+*.parquet
+*.sqlite
+*.db
+.DS_Store
+Thumbs.db
